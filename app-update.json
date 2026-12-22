@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "package": "com.appsdownloader.tv",
+  "version_name": "1.9.3",
+  "version_code": 30,
+  "size": 717929,
+  "sha256": "399094a187b51baa8cb84c23475276d0bbf94eae49be903cf99657af5bc167d7",
+  "notes": "uji upload",
+  "pub_date": "2026-12-22T00:44:53Z",
+  "mandatory": false,
+  "min_version_code": 0,
+  "urls": [
+    "https://panelapk.tukangservis.my.id/apk/apps-downloader/1.9.3.apk",
+    "https://raw.githubusercontent.com/kuroneko24/q7m2-cdn-files/main/apk/apps-downloader/1.9.3.apk"
+  ]
+}

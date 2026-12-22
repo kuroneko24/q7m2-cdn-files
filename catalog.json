@@ -1,0 +1,360 @@
+{
+  "schema": 2,
+  "updated_at": "2026-12-22T01:34:30Z",
+  "generator": "apks-downloader/server",
+  "size_unit": "byte",
+  "apps": [
+    {
+      "id": "adixtream",
+      "name": "AdiXtream",
+      "aliases": [
+        "AdiXtream",
+        "Adi Xtream"
+      ],
+      "package": "com.adixtream.app",
+      "version_name": "4.8.5",
+      "version_code": 92,
+      "size": 81529638,
+      "sha256": "02a10c0d93c305fd8360338a55e99d99e042196df5bc98dbd27bf1da2fb520c9",
+      "source": "server",
+      "status": "ok",
+      "note": "",
+      "urls": [
+        "https://panelapk.tukangservis.my.id/apk/adixtream/4.8.5.apk",
+        "https://raw.githubusercontent.com/kuroneko24/q7m2-cdn-files/main/apk/adixtream/4.8.5.apk"
+      ]
+    },
+    {
+      "id": "aura-tv",
+      "name": "Aura TV",
+      "aliases": [
+        "Aura TV",
+        "AuraTV",
+        "Aura"
+      ],
+      "package": "com.luthpunk.aurastream",
+      "version_name": "1.2.8",
+      "version_code": 114,
+      "size": 7612978,
+      "sha256": "33a4c0b6746dbe10f7107c59bb8a113af98691fc12a6e2a96cc3f20c0daf4ac6",
+      "source": "server",
+      "status": "ok",
+      "note": "",
+      "urls": [
+        "https://panelapk.tukangservis.my.id/apk/aura-tv/1.2.8.apk",
+        "https://raw.githubusercontent.com/kuroneko24/q7m2-cdn-files/main/apk/aura-tv/1.2.8.apk"
+      ]
+    },
+    {
+      "id": "bone-tv",
+      "name": "BONE TV",
+      "aliases": [
+        "BONE TV",
+        "BONETV",
+        "Bone TV"
+      ],
+      "package": "",
+      "version_name": "3.2",
+      "version_code": 32,
+      "size": 11723629,
+      "sha256": "71daaea819110807993772f0ad14351ad1466134509bea886befb39dd4673571",
+      "source": "server",
+      "status": "ok",
+      "note": "",
+      "urls": [
+        "https://panelapk.tukangservis.my.id/apk/bone-tv/3.2.apk",
+        "https://raw.githubusercontent.com/kuroneko24/q7m2-cdn-files/main/apk/bone-tv/3.2.apk"
+      ]
+    },
+    {
+      "id": "cloudstream",
+      "name": "CloudStream",
+      "aliases": [
+        "CloudStream",
+        "Cloud Stream"
+      ],
+      "package": "com.bayustecu.stecustream",
+      "version_name": "4.8.0",
+      "version_code": 68,
+      "size": 80649523,
+      "sha256": "ad9c8d2e5b894cb465eca85a45694604d181cb760c9cb85ee7538f4ba1bc5936",
+      "source": "server",
+      "status": "ok",
+      "note": "",
+      "urls": [
+        "https://panelapk.tukangservis.my.id/apk/cloudstream/4.8.0.apk",
+        "https://raw.githubusercontent.com/kuroneko24/q7m2-cdn-files/main/apk/cloudstream/4.8.0.apk"
+      ]
+    },
+    {
+      "id": "dopaminetv",
+      "name": "DopamineTV",
+      "aliases": [
+        "DopamineTV",
+        "Dopamine TV"
+      ],
+      "package": "com.dopaminetv",
+      "version_name": "1.0.9",
+      "version_code": 13,
+      "size": 17920502,
+      "sha256": "e1ebf35a3c5d244612eec3dcd517be321c58189b785670aa2697626f38d5c5a6",
+      "source": "server",
+      "status": "ok",
+      "note": "",
+      "urls": [
+        "https://panelapk.tukangservis.my.id/apk/dopaminetv/1.0.9.apk",
+        "https://raw.githubusercontent.com/kuroneko24/q7m2-cdn-files/main/apk/dopaminetv/1.0.9.apk"
+      ]
+    },
+    {
+      "id": "faae-tv",
+      "name": "FaaeTV",
+      "aliases": [
+        "FaaeTV",
+        "Faae TV"
+      ],
+      "package": "com.faae.faaetv",
+      "version_name": "1.26.24",
+      "version_code": 24,
+      "size": 8982240,
+      "sha256": "a6c40b26a1848174d9e8bca79d6bf2ad68777a204434adbb32978258a57e47e1",
+      "source": "server",
+      "status": "ok",
+      "note": "",
+      "urls": [
+        "https://panelapk.tukangservis.my.id/apk/faae-tv/1.26.24.apk",
+        "https://raw.githubusercontent.com/kuroneko24/q7m2-cdn-files/main/apk/faae-tv/1.26.24.apk"
+      ]
+    },
+    {
+      "id": "fctv33",
+      "name": "FCTV33 TV",
+      "aliases": [
+        "FCTV33",
+        "FCTV33 TV"
+      ],
+      "package": "com.fctv77.tv",
+      "version_name": "3.0.322",
+      "version_code": 322,
+      "size": 22270706,
+      "sha256": "06062ed105a4ff39b84de9bf9a41e9ae5e7dbd6dbd10dda5c0ffe145b9a11fef",
+      "source": "server",
+      "status": "ok",
+      "note": "",
+      "urls": [
+        "https://panelapk.tukangservis.my.id/apk/fctv33/3.0.322.apk",
+        "https://raw.githubusercontent.com/kuroneko24/q7m2-cdn-files/main/apk/fctv33/3.0.322.apk"
+      ]
+    },
+    {
+      "id": "gvision",
+      "name": "Gvision V3",
+      "aliases": [
+        "Gvision V3",
+        "Gvision",
+        "Gvision TV",
+        "GVision"
+      ],
+      "package": "",
+      "version_name": "3",
+      "version_code": 83,
+      "size": 9687897,
+      "sha256": "f5e57e83ab7280fe0b9e892af783b7ab522cd1dfb63a0c2fca668965bfeaed69",
+      "source": "server",
+      "status": "ok",
+      "note": "",
+      "urls": [
+        "https://panelapk.tukangservis.my.id/apk/gvision/3.apk",
+        "https://raw.githubusercontent.com/kuroneko24/q7m2-cdn-files/main/apk/gvision/3.apk"
+      ]
+    },
+    {
+      "id": "icn-playtv",
+      "name": "iCN PlayTV",
+      "aliases": [
+        "iCN PlayTV",
+        "iCNPlayTV",
+        "ICN PlayTV"
+      ],
+      "package": "",
+      "version_name": "1.1",
+      "version_code": 17,
+      "size": 8391998,
+      "sha256": "50f8b1f47ba42a75e2194535ca5ba68a1a19b5c861766d7d79d1cb1514671bd6",
+      "source": "server",
+      "status": "ok",
+      "note": "",
+      "urls": [
+        "https://panelapk.tukangservis.my.id/apk/icn-playtv/1.1.apk",
+        "https://raw.githubusercontent.com/kuroneko24/q7m2-cdn-files/main/apk/icn-playtv/1.1.apk"
+      ]
+    },
+    {
+      "id": "ion-tv",
+      "name": "ION TV",
+      "aliases": [
+        "ION TV",
+        "IONTV"
+      ],
+      "package": "com.ion.tv",
+      "version_name": "1.1.11",
+      "version_code": 22,
+      "size": 9579447,
+      "sha256": "1433516c9b9ac8e9baef7e1fbd631b0337df77e6d1cefa681c5a5ca730df1d49",
+      "source": "server",
+      "status": "ok",
+      "note": "",
+      "urls": [
+        "https://panelapk.tukangservis.my.id/apk/ion-tv/1.1.11.apk",
+        "https://raw.githubusercontent.com/kuroneko24/q7m2-cdn-files/main/apk/ion-tv/1.1.11.apk"
+      ]
+    },
+    {
+      "id": "kltra-tv",
+      "name": "KltraTV",
+      "aliases": [
+        "KltraTV",
+        "Kltra TV",
+        "Kltratv"
+      ],
+      "package": "com.kltra.tv",
+      "version_name": "3.1.1 - Hikari",
+      "version_code": 31,
+      "size": 15042746,
+      "sha256": "332bc83cb1554ab27ea90a44034227869cad0cd1f84e79fa9afd96ba0bcfec43",
+      "source": "server",
+      "status": "ok",
+      "note": "",
+      "urls": [
+        "https://panelapk.tukangservis.my.id/apk/kltra-tv/3.1.1_-_Hikari.apk",
+        "https://raw.githubusercontent.com/kuroneko24/q7m2-cdn-files/main/apk/kltra-tv/3.1.1_-_Hikari.apk"
+      ]
+    },
+    {
+      "id": "kotakawan",
+      "name": "KotakAwan",
+      "aliases": [
+        "KotakAwan",
+        "Kotak Awan"
+      ],
+      "package": "com.kotakawan.app",
+      "version_name": "1.0.1",
+      "version_code": 2,
+      "size": 15788515,
+      "sha256": "5b28116c17df6977bb7d661169b920d38c325a88b82d0f01cbacc586791c5402",
+      "source": "server",
+      "status": "ok",
+      "note": "",
+      "urls": [
+        "https://panelapk.tukangservis.my.id/apk/kotakawan/1.0.1.apk",
+        "https://raw.githubusercontent.com/kuroneko24/q7m2-cdn-files/main/apk/kotakawan/1.0.1.apk"
+      ]
+    },
+    {
+      "id": "moviebox-tv",
+      "name": "MovieBoxTV",
+      "aliases": [
+        "MovieBoxTV",
+        "MovieBox TV",
+        "MovieBox"
+      ],
+      "package": "com.community.mbox.tv",
+      "version_name": "1.2.0.0923.03",
+      "version_code": 50040025,
+      "size": 43277882,
+      "sha256": "b193d3d8d5c31d3ab030c88ca8829544579f0959f0ab8451ea804eda9f7cfd9c",
+      "source": "server",
+      "status": "ok",
+      "note": "",
+      "urls": [
+        "https://panelapk.tukangservis.my.id/apk/moviebox-tv/1.2.0.0923.03.apk",
+        "https://raw.githubusercontent.com/kuroneko24/q7m2-cdn-files/main/apk/moviebox-tv/1.2.0.0923.03.apk"
+      ]
+    },
+    {
+      "id": "smarttube",
+      "name": "SmartTube",
+      "aliases": [
+        "SmartTube",
+        "Smart Tube"
+      ],
+      "package": "org.smarttube.stable",
+      "version_name": "32.99",
+      "version_code": 2489,
+      "size": 35557414,
+      "sha256": "d488c752e1b44b04dcc0e557603ffbd45515840709aff853786da20e3b0342ff",
+      "source": "server",
+      "status": "ok",
+      "note": "",
+      "urls": [
+        "https://panelapk.tukangservis.my.id/apk/smarttube/32.99.apk",
+        "https://raw.githubusercontent.com/kuroneko24/q7m2-cdn-files/main/apk/smarttube/32.99.apk"
+      ]
+    },
+    {
+      "id": "tivora",
+      "name": "TIVORA",
+      "aliases": [
+        "TIVORA",
+        "Tivora V1.3",
+        "TIVORA V1.3"
+      ],
+      "package": "",
+      "version_name": "1.3",
+      "version_code": 4,
+      "size": 4451399,
+      "sha256": "fceb5e8d65ecfa8004f11fa61e0804efa6cfe05215914b8fc1498a5080297690",
+      "source": "server",
+      "status": "ok",
+      "note": "",
+      "urls": [
+        "https://panelapk.tukangservis.my.id/apk/tivora/1.3.apk",
+        "https://raw.githubusercontent.com/kuroneko24/q7m2-cdn-files/main/apk/tivora/1.3.apk"
+      ]
+    },
+    {
+      "id": "youtube-khusus-tv",
+      "name": "YouTube Khusus TV Android (Tanpa Iklan)",
+      "aliases": [
+        "YouTube Khusus TV Android (Tanpa Iklan)",
+        "YouTube Khusus TV",
+        "YouTube Tanpa Iklan",
+        "Youtube Khusus TV"
+      ],
+      "package": "",
+      "version_name": "1.1.2",
+      "version_code": 10102,
+      "size": 42420778,
+      "sha256": "b596032311b2d3c431b3a87373709ca292ed487d3daf52385eb253b720c05085",
+      "source": "server",
+      "status": "ok",
+      "note": "",
+      "urls": [
+        "https://panelapk.tukangservis.my.id/apk/youtube-khusus-tv/1.1.2.apk",
+        "https://raw.githubusercontent.com/kuroneko24/q7m2-cdn-files/main/apk/youtube-khusus-tv/1.1.2.apk"
+      ]
+    },
+    {
+      "id": "youtube-no-iklan",
+      "name": "Youtube No iklan",
+      "aliases": [
+        "Youtube No iklan",
+        "YouTube No Iklan",
+        "TizenTube",
+        "Youtube No ads"
+      ],
+      "package": "io.gh.reisxd.tizentube.cobalt",
+      "version_name": "2.0.3",
+      "version_code": 203,
+      "size": 80570825,
+      "sha256": "72a3527f520db3a1b414916ad96481244e451c41e272ae33344ae5e79abb37dd",
+      "source": "server",
+      "status": "ok",
+      "note": "",
+      "urls": [
+        "https://panelapk.tukangservis.my.id/apk/youtube-no-iklan/2.0.3.apk",
+        "https://raw.githubusercontent.com/kuroneko24/q7m2-cdn-files/main/apk/youtube-no-iklan/2.0.3.apk"
+      ]
+    }
+  ]
+}
