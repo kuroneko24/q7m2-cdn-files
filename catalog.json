@@ -1,6 +1,6 @@
 {
   "schema": 3,
-  "updated_at": "2026-12-23T18:10:46Z",
+  "updated_at": "2026-12-23T22:00:22Z",
   "generator": "apks-downloader/server",
   "size_unit": "byte",
   "categories": [
@@ -52,16 +52,16 @@
       ],
       "package": "com.luthpunk.aurastream",
       "category": "TV Online",
-      "version_name": "1.2.8",
-      "version_code": 114,
-      "size": 7612978,
-      "sha256": "33a4c0b6746dbe10f7107c59bb8a113af98691fc12a6e2a96cc3f20c0daf4ac6",
+      "version_name": "1.2.9",
+      "version_code": 115,
+      "size": 7600192,
+      "sha256": "96398ea5e3b415045114450caa3cb213ef2b2399a290f85f753e57a4265c36e9",
       "source": "server",
       "status": "ok",
       "note": "",
       "urls": [
-        "https://panelapk.tukangservis.my.id/apk/aura-tv/1.2.8.apk",
-        "https://raw.githubusercontent.com/kuroneko24/q7m2-cdn-files/main/apk/aura-tv/1.2.8.apk"
+        "https://panelapk.tukangservis.my.id/apk/aura-tv/1.2.9-c115.apk",
+        "https://raw.githubusercontent.com/kuroneko24/q7m2-cdn-files/main/apk/aura-tv/1.2.9-c115.apk"
       ]
     },
     {
