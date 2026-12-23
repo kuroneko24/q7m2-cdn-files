@@ -2,15 +2,15 @@
   "schema": 1,
   "package": "com.appsdownloader.tv",
   "version_name": "2.0.0",
-  "version_code": 63,
+  "version_code": 64,
   "size": 406717,
-  "sha256": "7699c631997fe2af6ea1f261214f0e91af4bd3aace3034df7e52ffefc3a9a0ce",
-  "notes": "Dukungan kode trial: unduhan bisa dibatasi per perangkat (Maks. unduhan di panel Kode Lisensi).",
-  "pub_date": "2026-12-23T15:55:59Z",
+  "sha256": "721ccf5a9255caf8181953ab5e0942a9d9d5d280268929c2e2dfef0e544ef889",
+  "notes": "Tahan server mati: katalog ambil cadangan mirror GitHub, error 5xx tidak memaksa aktivasi ulang.",
+  "pub_date": "2026-12-23T18:49:33Z",
   "mandatory": false,
   "min_version_code": 0,
   "urls": [
-    "https://panelapk.tukangservis.my.id/apk/apps-downloader/2.0.0-c63.apk",
-    "https://raw.githubusercontent.com/kuroneko24/q7m2-cdn-files/main/apk/apps-downloader/2.0.0-c63.apk"
+    "https://panelapk.tukangservis.my.id/apk/apps-downloader/2.0.0-c64.apk",
+    "https://raw.githubusercontent.com/kuroneko24/q7m2-cdn-files/main/apk/apps-downloader/2.0.0-c64.apk"
   ]
 }
