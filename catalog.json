@@ -1,6 +1,6 @@
 {
   "schema": 3,
-  "updated_at": "2026-12-22T23:06:27Z",
+  "updated_at": "2026-12-23T16:40:30Z",
   "generator": "apks-downloader/server",
   "size_unit": "byte",
   "categories": [
@@ -12,7 +12,7 @@
     {
       "id": "film-series",
       "name": "Film & Series",
-      "count": 3
+      "count": 4
     },
     {
       "id": "youtube",
@@ -213,6 +213,27 @@
       "urls": [
         "https://panelapk.tukangservis.my.id/apk/icn-playtv/1.1.apk",
         "https://raw.githubusercontent.com/kuroneko24/q7m2-cdn-files/main/apk/icn-playtv/1.1.apk"
+      ]
+    },
+    {
+      "id": "idlix",
+      "name": "IDLIX",
+      "aliases": [
+        "IDLIX",
+        "Idlix"
+      ],
+      "package": "",
+      "category": "Film & Series",
+      "version_name": "1.0.10",
+      "version_code": 11,
+      "size": 4159018,
+      "sha256": "bb53e863b0da9afb80047279638f4b12c5c65d25e90651f726f12af513a9ecef",
+      "source": "server",
+      "status": "ok",
+      "note": "",
+      "urls": [
+        "https://panelapk.tukangservis.my.id/apk/idlix/1.0.10.apk",
+        "https://raw.githubusercontent.com/kuroneko24/q7m2-cdn-files/main/apk/idlix/1.0.10.apk"
       ]
     },
     {

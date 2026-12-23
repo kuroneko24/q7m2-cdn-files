@@ -1,16 +1,16 @@
 {
   "schema": 1,
   "package": "com.appsdownloader.tv",
-  "version_name": "2.0.1",
-  "version_code": 32,
-  "size": 709814,
-  "sha256": "1e4640ebce14bd00717fb66a81cbac73e7f34eb989c303f93deb134248c7462e",
-  "notes": "2.0.1: bangun ulang bersih tanpa MediaFire/Prefs; katalog dari server sendiri",
-  "pub_date": "2026-12-22T10:37:56Z",
+  "version_name": "2.0.0",
+  "version_code": 63,
+  "size": 406717,
+  "sha256": "7699c631997fe2af6ea1f261214f0e91af4bd3aace3034df7e52ffefc3a9a0ce",
+  "notes": "Dukungan kode trial: unduhan bisa dibatasi per perangkat (Maks. unduhan di panel Kode Lisensi).",
+  "pub_date": "2026-12-23T15:55:59Z",
   "mandatory": false,
   "min_version_code": 0,
   "urls": [
-    "https://panelapk.tukangservis.my.id/apk/apps-downloader/2.0.1.apk",
-    "https://raw.githubusercontent.com/kuroneko24/q7m2-cdn-files/main/apk/apps-downloader/2.0.1.apk"
+    "https://panelapk.tukangservis.my.id/apk/apps-downloader/2.0.0-c63.apk",
+    "https://raw.githubusercontent.com/kuroneko24/q7m2-cdn-files/main/apk/apps-downloader/2.0.0-c63.apk"
   ]
 }
