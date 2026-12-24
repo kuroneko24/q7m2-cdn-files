@@ -1,15 +1,15 @@
 {
   "schema": 1,
   "package": "com.appsdownloader.tv",
-  "version_name": "2.0.13",
-  "version_code": 77,
+  "version_name": "2.0.14",
+  "version_code": 78,
   "size": 410752,
-  "sha256": "5d9afaadb2bb5059b33aa8c75b4c323279c2ce6b92501756d07fc49ba43bb889",
-  "notes": "revert polish UI ke tampilan 2.0.11",
-  "pub_date": "2026-12-24T12:46:48Z",
+  "sha256": "d0e98e4648e9bb8f5a767d52cf72d8c6ed04845d17b849b6a657a2e20de7d428",
+  "notes": "animasi highlight grid: crossfade ring + lift/settle 120ms, tanpa rebind saat pindah fokus",
+  "pub_date": "2026-12-24T13:21:03Z",
   "mandatory": false,
   "min_version_code": 0,
   "urls": [
-    "https://panelapk.tukangservis.my.id/apk/apps-downloader/2.0.13-c77.apk"
+    "https://panelapk.tukangservis.my.id/apk/apps-downloader/2.0.14-c78.apk"
   ]
 }
