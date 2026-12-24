@@ -10,7 +10,6 @@
   "mandatory": false,
   "min_version_code": 0,
   "urls": [
-    "https://panelapk.tukangservis.my.id/apk/apps-downloader/2.0.11-c75.apk",
-    "https://raw.githubusercontent.com/kuroneko24/q7m2-cdn-files/main/apk/apps-downloader/2.0.11-c75.apk"
+    "https://panelapk.tukangservis.my.id/apk/apps-downloader/2.0.11-c75.apk"
   ]
 }
