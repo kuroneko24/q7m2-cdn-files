@@ -1,15 +1,15 @@
 {
   "schema": 1,
   "package": "com.appsdownloader.tv",
-  "version_name": "2.0.11",
-  "version_code": 75,
+  "version_name": "2.0.12",
+  "version_code": 76,
   "size": 410752,
-  "sha256": "111488ca80e075d92a8ddf0fcdac14483abab8a6eedb19681b9658e8f45966b7",
-  "notes": "2.0.11: perbaiki pilihan ikon (MovieBoxTV, TizenTube), marquee nama app, badge kartu, navigasi grid",
-  "pub_date": "2026-12-24T09:29:50Z",
+  "sha256": "2988bd03dba911060ed44cae12262019c225884b4a1c93e4b63815c2ac9fd203",
+  "notes": "polish UI: radius konsentris, transisi swap tombol-progress, type scale",
+  "pub_date": "2026-12-24T12:31:06Z",
   "mandatory": false,
   "min_version_code": 0,
   "urls": [
-    "https://panelapk.tukangservis.my.id/apk/apps-downloader/2.0.11-c75.apk"
+    "https://panelapk.tukangservis.my.id/apk/apps-downloader/2.0.12-c76.apk"
   ]
 }
