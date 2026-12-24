@@ -1,15 +1,15 @@
 {
   "schema": 1,
   "package": "com.appsdownloader.tv",
-  "version_name": "2.0.17",
-  "version_code": 81,
+  "version_name": "2.0.18",
+  "version_code": 82,
   "size": 414848,
-  "sha256": "de0786c647e25cf3700905d65509b7168c0cadc8e007b1a55b6fb3fb2b724308",
-  "notes": "durasi gulir antarbaris 200ms jadi 300ms",
-  "pub_date": "2026-12-24T14:47:44Z",
+  "sha256": "f1905302f84c03203a480bfa40c9cdeb61381ba27445a99b887b938c75ce526c",
+  "notes": "tahan D-pad: highlight ditukar instan tanpa animasi lompat; lepas tombol = animasi normal",
+  "pub_date": "2026-12-24T14:58:15Z",
   "mandatory": false,
   "min_version_code": 0,
   "urls": [
-    "https://panelapk.tukangservis.my.id/apk/apps-downloader/2.0.17-c81.apk"
+    "https://panelapk.tukangservis.my.id/apk/apps-downloader/2.0.18-c82.apk"
   ]
 }
