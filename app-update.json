@@ -1,15 +1,15 @@
 {
   "schema": 1,
   "package": "com.appsdownloader.tv",
-  "version_name": "2.0.14",
-  "version_code": 78,
+  "version_name": "2.0.15",
+  "version_code": 79,
   "size": 410752,
-  "sha256": "d0e98e4648e9bb8f5a767d52cf72d8c6ed04845d17b849b6a657a2e20de7d428",
-  "notes": "animasi highlight grid: crossfade ring + lift/settle 120ms, tanpa rebind saat pindah fokus",
-  "pub_date": "2026-12-24T13:21:03Z",
+  "sha256": "50c949b64dfb5f72f408891c864c896e563cc6a0154d1816ad0e64704c544329",
+  "notes": "animasi reveal kartu saat scroll grid: fade + slide 14dp dari arah scroll",
+  "pub_date": "2026-12-24T13:51:13Z",
   "mandatory": false,
   "min_version_code": 0,
   "urls": [
-    "https://panelapk.tukangservis.my.id/apk/apps-downloader/2.0.14-c78.apk"
+    "https://panelapk.tukangservis.my.id/apk/apps-downloader/2.0.15-c79.apk"
   ]
 }
