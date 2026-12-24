@@ -1,16 +1,16 @@
 {
   "schema": 1,
   "package": "com.appsdownloader.tv",
-  "version_name": "2.0.0",
-  "version_code": 64,
-  "size": 406717,
-  "sha256": "721ccf5a9255caf8181953ab5e0942a9d9d5d280268929c2e2dfef0e544ef889",
-  "notes": "Tahan server mati: katalog ambil cadangan mirror GitHub, error 5xx tidak memaksa aktivasi ulang.",
-  "pub_date": "2026-12-23T18:49:33Z",
+  "version_name": "2.0.11",
+  "version_code": 75,
+  "size": 410752,
+  "sha256": "111488ca80e075d92a8ddf0fcdac14483abab8a6eedb19681b9658e8f45966b7",
+  "notes": "2.0.11: perbaiki pilihan ikon (MovieBoxTV, TizenTube), marquee nama app, badge kartu, navigasi grid",
+  "pub_date": "2026-12-24T09:29:50Z",
   "mandatory": false,
   "min_version_code": 0,
   "urls": [
-    "https://panelapk.tukangservis.my.id/apk/apps-downloader/2.0.0-c64.apk",
-    "https://raw.githubusercontent.com/kuroneko24/q7m2-cdn-files/main/apk/apps-downloader/2.0.0-c64.apk"
+    "https://panelapk.tukangservis.my.id/apk/apps-downloader/2.0.11-c75.apk",
+    "https://raw.githubusercontent.com/kuroneko24/q7m2-cdn-files/main/apk/apps-downloader/2.0.11-c75.apk"
   ]
 }
