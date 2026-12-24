@@ -1,6 +1,6 @@
 {
   "schema": 3,
-  "updated_at": "2026-12-23T22:00:22Z",
+  "updated_at": "2026-12-24T09:56:24Z",
   "generator": "apks-downloader/server",
   "size_unit": "byte",
   "categories": [
@@ -151,10 +151,11 @@
     },
     {
       "id": "fctv33",
-      "name": "FCTV33 TV",
+      "name": "FCTV33 Sports",
       "aliases": [
         "FCTV33",
-        "FCTV33 TV"
+        "FCTV33 TV",
+        "FCTV33 Sports"
       ],
       "package": "com.fctv77.tv",
       "category": "TV Online",
@@ -302,7 +303,7 @@
     },
     {
       "id": "moviebox-tv",
-      "name": "MovieBoxTV",
+      "name": "MovieBox",
       "aliases": [
         "MovieBoxTV",
         "MovieBox TV",
