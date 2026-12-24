@@ -1,15 +1,15 @@
 {
   "schema": 1,
   "package": "com.appsdownloader.tv",
-  "version_name": "2.0.25",
-  "version_code": 89,
+  "version_name": "2.0.26",
+  "version_code": 90,
   "size": 414848,
-  "sha256": "8251cea57705ac2f59b2b13bdda9578951c6fce91580029a49633258b4bc162e",
-  "notes": "3 baris penuh per halaman; refresh & masa aktif hijau",
-  "pub_date": "2026-12-24T18:38:09Z",
+  "sha256": "50abad5de57b990c39499dac25af3e59a53a35d33c7a53fc1c495e64c25d4207",
+  "notes": "teks kartu (nama, ukuran, versi) center_vertical sejajar ikon",
+  "pub_date": "2026-12-24T18:45:08Z",
   "mandatory": false,
   "min_version_code": 0,
   "urls": [
-    "https://panelapk.tukangservis.my.id/apk/apps-downloader/2.0.25-c89.apk"
+    "https://panelapk.tukangservis.my.id/apk/apps-downloader/2.0.26-c90.apk"
   ]
 }
