@@ -1,15 +1,15 @@
 {
   "schema": 1,
   "package": "com.appsdownloader.tv",
-  "version_name": "2.0.12",
-  "version_code": 76,
+  "version_name": "2.0.13",
+  "version_code": 77,
   "size": 410752,
-  "sha256": "2988bd03dba911060ed44cae12262019c225884b4a1c93e4b63815c2ac9fd203",
-  "notes": "polish UI: radius konsentris, transisi swap tombol-progress, type scale",
-  "pub_date": "2026-12-24T12:31:06Z",
+  "sha256": "5d9afaadb2bb5059b33aa8c75b4c323279c2ce6b92501756d07fc49ba43bb889",
+  "notes": "revert polish UI ke tampilan 2.0.11",
+  "pub_date": "2026-12-24T12:46:48Z",
   "mandatory": false,
   "min_version_code": 0,
   "urls": [
-    "https://panelapk.tukangservis.my.id/apk/apps-downloader/2.0.12-c76.apk"
+    "https://panelapk.tukangservis.my.id/apk/apps-downloader/2.0.13-c77.apk"
   ]
 }
