@@ -1,6 +1,6 @@
 {
   "schema": 3,
-  "updated_at": "2026-12-24T17:59:00Z",
+  "updated_at": "2026-12-24T18:06:21Z",
   "generator": "apks-downloader/server",
   "size_unit": "byte",
   "categories": [
@@ -12,7 +12,7 @@
     {
       "id": "film-series",
       "name": "Film & Series",
-      "count": 5
+      "count": 6
     },
     {
       "id": "youtube",
@@ -431,6 +431,27 @@
       "urls": [
         "https://panelapk.tukangservis.my.id/apk/tv/1.28-tv-c29.apk",
         "https://raw.githubusercontent.com/kuroneko24/q7m2-cdn-files/main/apk/tv/1.28-tv-c29.apk"
+      ]
+    },
+    {
+      "id": "origin",
+      "name": "Origin",
+      "aliases": [
+        "Origin",
+        "origin"
+      ],
+      "package": "io.github.betterstremio.origin",
+      "category": "Film & Series",
+      "version_name": "3.3.8",
+      "version_code": 30308,
+      "size": 8307449,
+      "sha256": "9bab07446eb272bf59e57679a09dad884d08a99406a8f31b7752993f29dacca7",
+      "source": "server",
+      "status": "ok",
+      "note": "",
+      "urls": [
+        "https://panelapk.tukangservis.my.id/apk/origin/3.3.8-c30308.apk",
+        "https://raw.githubusercontent.com/kuroneko24/q7m2-cdn-files/main/apk/origin/3.3.8-c30308.apk"
       ]
     }
   ]
