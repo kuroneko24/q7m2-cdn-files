@@ -1,6 +1,6 @@
 {
   "schema": 3,
-  "updated_at": "2026-12-24T16:31:10Z",
+  "updated_at": "2026-12-24T16:43:19Z",
   "generator": "apks-downloader/server",
   "size_unit": "byte",
   "categories": [
@@ -12,7 +12,7 @@
     {
       "id": "film-series",
       "name": "Film & Series",
-      "count": 5
+      "count": 4
     },
     {
       "id": "youtube",
@@ -410,27 +410,6 @@
       "urls": [
         "https://panelapk.tukangservis.my.id/apk/youtube-no-iklan/2.0.3.apk",
         "https://raw.githubusercontent.com/kuroneko24/q7m2-cdn-files/main/apk/youtube-no-iklan/2.0.3.apk"
-      ]
-    },
-    {
-      "id": "morpha",
-      "name": "LOKLOK TV",
-      "aliases": [
-        "morpha",
-        "LOKLOK TV"
-      ],
-      "package": "com.novan.morpha",
-      "category": "Film & Series",
-      "version_name": "1.1.0",
-      "version_code": 1011,
-      "size": 54498128,
-      "sha256": "38b677dc881170779440a31715d798a257387df7b430d26bb55a650550e17d94",
-      "source": "server",
-      "status": "ok",
-      "note": "",
-      "urls": [
-        "https://panelapk.tukangservis.my.id/apk/morpha/1.1.0-c1011.apk",
-        "https://raw.githubusercontent.com/kuroneko24/q7m2-cdn-files/main/apk/morpha/1.1.0-c1011.apk"
       ]
     }
   ]

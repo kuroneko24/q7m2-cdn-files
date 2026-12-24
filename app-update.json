@@ -1,15 +1,15 @@
 {
   "schema": 1,
   "package": "com.appsdownloader.tv",
-  "version_name": "2.0.21",
-  "version_code": 85,
+  "version_name": "2.0.22",
+  "version_code": 86,
   "size": 414848,
-  "sha256": "339813c35ce19a4b28d0420b2e8adb7b548eedeec4cb822ffd3869ddc1e518c4",
-  "notes": "tombol cari pindah ke rail sejajar KATALOG, hijau sama seperti tulisan kategori",
-  "pub_date": "2026-12-24T16:33:15Z",
+  "sha256": "44adf494044860201bc70921ecf3708c8d21f6ec240a916864cf7381803148b3",
+  "notes": "tombol self update pindah ke atas tombol refresh di rail dengan ukuran sama; tulisan KATALOG hijau",
+  "pub_date": "2026-12-24T16:44:51Z",
   "mandatory": false,
   "min_version_code": 0,
   "urls": [
-    "https://panelapk.tukangservis.my.id/apk/apps-downloader/2.0.21-c85.apk"
+    "https://panelapk.tukangservis.my.id/apk/apps-downloader/2.0.22-c86.apk"
   ]
 }
