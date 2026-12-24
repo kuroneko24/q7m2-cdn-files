@@ -1,6 +1,6 @@
 {
   "schema": 3,
-  "updated_at": "2026-12-24T16:43:19Z",
+  "updated_at": "2026-12-24T17:59:00Z",
   "generator": "apks-downloader/server",
   "size_unit": "byte",
   "categories": [
@@ -12,7 +12,7 @@
     {
       "id": "film-series",
       "name": "Film & Series",
-      "count": 4
+      "count": 5
     },
     {
       "id": "youtube",
@@ -410,6 +410,27 @@
       "urls": [
         "https://panelapk.tukangservis.my.id/apk/youtube-no-iklan/2.0.3.apk",
         "https://raw.githubusercontent.com/kuroneko24/q7m2-cdn-files/main/apk/youtube-no-iklan/2.0.3.apk"
+      ]
+    },
+    {
+      "id": "tv",
+      "name": "Nobargasi Tv",
+      "aliases": [
+        "Nobargasi Tv",
+        "tv"
+      ],
+      "package": "id.ruangtonton.app.tv",
+      "category": "Film & Series",
+      "version_name": "1.28-tv",
+      "version_code": 29,
+      "size": 1638809,
+      "sha256": "36f4f5f21dbb66ddf3ddef58f2c9850ff5197dc6ad485504234f2ef3fbb4ba32",
+      "source": "server",
+      "status": "ok",
+      "note": "",
+      "urls": [
+        "https://panelapk.tukangservis.my.id/apk/tv/1.28-tv-c29.apk",
+        "https://raw.githubusercontent.com/kuroneko24/q7m2-cdn-files/main/apk/tv/1.28-tv-c29.apk"
       ]
     }
   ]
