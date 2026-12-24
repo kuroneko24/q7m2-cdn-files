@@ -1,15 +1,15 @@
 {
   "schema": 1,
   "package": "com.appsdownloader.tv",
-  "version_name": "2.0.19",
-  "version_code": 83,
+  "version_name": "2.0.20",
+  "version_code": 84,
   "size": 414848,
-  "sha256": "d629f6e3995312b704523762da5bfc1dd6e55c019f3a9fb657076b35584695ad",
-  "notes": "gulir antarbaris pakai loop frame sendiri; seleksi+highlight maju langsung tiap tekan, tahan/cepat mulus tanpa hop",
-  "pub_date": "2026-12-24T15:27:36Z",
+  "sha256": "e6ee7ea256177a4e5a6d6c9ab4a393f7146726c216fdb651d5f404ec8ae18224",
+  "notes": "tahan D-pad: satu baris per 300ms, gulir tetap mulus tidak terlalu cepat",
+  "pub_date": "2026-12-24T16:08:25Z",
   "mandatory": false,
   "min_version_code": 0,
   "urls": [
-    "https://panelapk.tukangservis.my.id/apk/apps-downloader/2.0.19-c83.apk"
+    "https://panelapk.tukangservis.my.id/apk/apps-downloader/2.0.20-c84.apk"
   ]
 }
