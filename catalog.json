@@ -1,6 +1,6 @@
 {
   "schema": 3,
-  "updated_at": "2026-12-24T18:06:21Z",
+  "updated_at": "2026-12-24T22:01:28Z",
   "generator": "apks-downloader/server",
   "size_unit": "byte",
   "categories": [
@@ -246,16 +246,16 @@
       ],
       "package": "com.ion.tv",
       "category": "TV Online",
-      "version_name": "1.1.11",
-      "version_code": 22,
-      "size": 9579447,
-      "sha256": "1433516c9b9ac8e9baef7e1fbd631b0337df77e6d1cefa681c5a5ca730df1d49",
+      "version_name": "1.1.12",
+      "version_code": 23,
+      "size": 8205532,
+      "sha256": "325277fd91f8bb1432468802d104f5471d41fa863c3e7f553e17401ca4063f40",
       "source": "server",
       "status": "ok",
       "note": "",
       "urls": [
-        "https://panelapk.tukangservis.my.id/apk/ion-tv/1.1.11.apk",
-        "https://raw.githubusercontent.com/kuroneko24/q7m2-cdn-files/main/apk/ion-tv/1.1.11.apk"
+        "https://panelapk.tukangservis.my.id/apk/ion-tv/1.1.12-c23.apk",
+        "https://raw.githubusercontent.com/kuroneko24/q7m2-cdn-files/main/apk/ion-tv/1.1.12-c23.apk"
       ]
     },
     {
