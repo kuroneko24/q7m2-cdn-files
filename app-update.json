@@ -1,15 +1,15 @@
 {
   "schema": 1,
   "package": "com.appsdownloader.tv",
-  "version_name": "2.0.36",
-  "version_code": 100,
+  "version_name": "2.0.37",
+  "version_code": 101,
   "size": 418944,
-  "sha256": "37a062cbf61c268148c9405d7fb2f8d46112e805e414abef6c60e58df759c3a9",
-  "notes": "animasi muncul/hilang popup keluar lebih halus (fade+scale), animasi bawaan getar dimatikan",
-  "pub_date": "2026-12-25T16:40:13Z",
+  "sha256": "027705e595040caa262111dee1c4b820c3700934ae35edc31cd87d666ce3e641",
+  "notes": "perbaiki kedip saat popup keluar muncul; state alpha disiapkan sebelum show",
+  "pub_date": "2026-12-25T16:45:15Z",
   "mandatory": false,
   "min_version_code": 0,
   "urls": [
-    "https://panelapk.tukangservis.my.id/apk/apps-downloader/2.0.36-c100.apk"
+    "https://panelapk.tukangservis.my.id/apk/apps-downloader/2.0.37-c101.apk"
   ]
 }
