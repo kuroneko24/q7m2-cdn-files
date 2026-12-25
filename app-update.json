@@ -1,15 +1,15 @@
 {
   "schema": 1,
   "package": "com.appsdownloader.tv",
-  "version_name": "2.0.27",
-  "version_code": 91,
+  "version_name": "2.0.28",
+  "version_code": 92,
   "size": 414848,
-  "sha256": "dc678fcf1854cbaebcb2493f4f7b23a553fcf41a9c92620a05a8f46cce2d50be",
-  "notes": "strip otomatis tampil di kolom kode lisensi",
-  "pub_date": "2026-12-25T04:43:27Z",
+  "sha256": "3f5da6f48ee98cb17c553414d537291c934af3c76540479e489e39c3a512836a",
+  "notes": "placeholder XXXX-XXXX, strip tampil sebelum mengetik",
+  "pub_date": "2026-12-25T04:49:52Z",
   "mandatory": false,
   "min_version_code": 0,
   "urls": [
-    "https://panelapk.tukangservis.my.id/apk/apps-downloader/2.0.27-c91.apk"
+    "https://panelapk.tukangservis.my.id/apk/apps-downloader/2.0.28-c92.apk"
   ]
 }
