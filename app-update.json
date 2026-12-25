@@ -1,15 +1,15 @@
 {
   "schema": 1,
   "package": "com.appsdownloader.tv",
-  "version_name": "2.0.28",
-  "version_code": 92,
+  "version_name": "2.0.29",
+  "version_code": 93,
   "size": 414848,
-  "sha256": "3f5da6f48ee98cb17c553414d537291c934af3c76540479e489e39c3a512836a",
-  "notes": "placeholder XXXX-XXXX, strip tampil sebelum mengetik",
-  "pub_date": "2026-12-25T04:49:52Z",
+  "sha256": "95047f8fc7b638da2f0d6451ca884b62e7fa2a111bf7a6b6a8b67fb68b64ebf5",
+  "notes": "dialog konfirmasi keluar aplikasi saat tekan Back di rail/grid",
+  "pub_date": "2026-12-25T05:03:38Z",
   "mandatory": false,
   "min_version_code": 0,
   "urls": [
-    "https://panelapk.tukangservis.my.id/apk/apps-downloader/2.0.28-c92.apk"
+    "https://panelapk.tukangservis.my.id/apk/apps-downloader/2.0.29-c93.apk"
   ]
 }
