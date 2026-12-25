@@ -1,15 +1,15 @@
 {
   "schema": 1,
   "package": "com.appsdownloader.tv",
-  "version_name": "2.0.33",
-  "version_code": 97,
-  "size": 414848,
-  "sha256": "0c38eb62682ea7c6208d3743f4b41f2dc467ea63fa36cbb04b50582ec3ffe05b",
-  "notes": "hapus semua teks abu-abu kecuali ID perangkat & versi, judul MASUKAN KODE AKTIVASI diperbesar dan di tengah",
-  "pub_date": "2026-12-25T16:19:10Z",
+  "version_name": "2.0.34",
+  "version_code": 98,
+  "size": 418944,
+  "sha256": "b83a3e8708e10fe768cc3b56c2d9bc56ad6bb947d31dfe23349d621490c4fde5",
+  "notes": "popup keluar aplikasi bergaya kartu aktivasi kode / update (judul hijau, tombol YA hijau & TIDAK sekunder)",
+  "pub_date": "2026-12-25T16:23:16Z",
   "mandatory": false,
   "min_version_code": 0,
   "urls": [
-    "https://panelapk.tukangservis.my.id/apk/apps-downloader/2.0.33-c97.apk"
+    "https://panelapk.tukangservis.my.id/apk/apps-downloader/2.0.34-c98.apk"
   ]
 }
