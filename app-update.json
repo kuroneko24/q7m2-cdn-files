@@ -1,15 +1,15 @@
 {
   "schema": 1,
   "package": "com.appsdownloader.tv",
-  "version_name": "2.0.31",
-  "version_code": 95,
+  "version_name": "2.0.33",
+  "version_code": 97,
   "size": 414848,
-  "sha256": "abc655310da31db8235608618900decc25cb93780296f2b7a82d201e8c988b88",
-  "notes": "layar kode: 8 kotak 1 huruf + strip setelah kotak 4, teks Masukan kode di atas, teks lain dihapus kecuali ID perangkat/versi, auto-submit, tahan keyboard",
-  "pub_date": "2026-12-25T16:05:47Z",
+  "sha256": "0c38eb62682ea7c6208d3743f4b41f2dc467ea63fa36cbb04b50582ec3ffe05b",
+  "notes": "hapus semua teks abu-abu kecuali ID perangkat & versi, judul MASUKAN KODE AKTIVASI diperbesar dan di tengah",
+  "pub_date": "2026-12-25T16:19:10Z",
   "mandatory": false,
   "min_version_code": 0,
   "urls": [
-    "https://panelapk.tukangservis.my.id/apk/apps-downloader/2.0.31-c95.apk"
+    "https://panelapk.tukangservis.my.id/apk/apps-downloader/2.0.33-c97.apk"
   ]
 }
