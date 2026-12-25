@@ -1,15 +1,15 @@
 {
   "schema": 1,
   "package": "com.appsdownloader.tv",
-  "version_name": "2.0.30",
-  "version_code": 94,
+  "version_name": "2.0.31",
+  "version_code": 95,
   "size": 414848,
-  "sha256": "f28d4725aec4af9a0ffa482ed785ac5c2ecd8fc23b6b60504e5162215c9cd702",
-  "notes": "kolom kode: placeholder XXXX-XXXX (X abu-abu, strip hitam), label Kode lisensi dipindah ke atas kolom",
-  "pub_date": "2026-12-25T15:37:18Z",
+  "sha256": "abc655310da31db8235608618900decc25cb93780296f2b7a82d201e8c988b88",
+  "notes": "layar kode: 8 kotak 1 huruf + strip setelah kotak 4, teks Masukan kode di atas, teks lain dihapus kecuali ID perangkat/versi, auto-submit, tahan keyboard",
+  "pub_date": "2026-12-25T16:05:47Z",
   "mandatory": false,
   "min_version_code": 0,
   "urls": [
-    "https://panelapk.tukangservis.my.id/apk/apps-downloader/2.0.30-c94.apk"
+    "https://panelapk.tukangservis.my.id/apk/apps-downloader/2.0.31-c95.apk"
   ]
 }
