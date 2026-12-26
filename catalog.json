@@ -1,6 +1,6 @@
 {
   "schema": 3,
-  "updated_at": "2026-12-25T12:00:32Z",
+  "updated_at": "2026-12-26T11:48:28Z",
   "generator": "apks-downloader/server",
   "size_unit": "byte",
   "categories": [
@@ -289,16 +289,16 @@
       ],
       "package": "com.kotakawan.app",
       "category": "Film & Series",
-      "version_name": "1.0.2",
-      "version_code": 3,
+      "version_name": "1.0.3",
+      "version_code": 4,
       "size": 15826078,
-      "sha256": "0992624fc2670364aa0bc2ca2c8ae391c2d4298db5e4e02965df7b7f2c1ef3c5",
+      "sha256": "aebd8ffb63fe73c328d17f4bc13aa7568ebf034afb887e837db6633e0a235365",
       "source": "server",
       "status": "ok",
       "note": "",
       "urls": [
-        "https://panelapk.tukangservis.my.id/apk/kotakawan/1.0.2.apk",
-        "https://raw.githubusercontent.com/kuroneko24/q7m2-cdn-files/main/apk/kotakawan/1.0.2.apk"
+        "https://panelapk.tukangservis.my.id/apk/kotakawan/1.0.3-c4.apk",
+        "https://raw.githubusercontent.com/kuroneko24/q7m2-cdn-files/main/apk/kotakawan/1.0.3-c4.apk"
       ]
     },
     {
