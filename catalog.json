@@ -1,18 +1,18 @@
 {
   "schema": 3,
-  "updated_at": "2026-12-27T10:41:44Z",
+  "updated_at": "2026-12-27T11:11:03Z",
   "generator": "apks-downloader/server",
   "size_unit": "byte",
   "categories": [
     {
-      "id": "tv-online",
-      "name": "TV Online",
-      "count": 11
-    },
-    {
       "id": "film-series",
       "name": "Film & Series",
-      "count": 6
+      "count": 7
+    },
+    {
+      "id": "tv-online",
+      "name": "TV Online",
+      "count": 10
     },
     {
       "id": "youtube",
@@ -29,7 +29,7 @@
         "Adi Xtream"
       ],
       "package": "com.adixtream.app",
-      "category": "TV Online",
+      "category": "Film & Series",
       "version_name": "4.8.5",
       "version_code": 92,
       "size": 81529638,
