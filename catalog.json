@@ -1,6 +1,6 @@
 {
   "schema": 3,
-  "updated_at": "2026-12-27T04:13:28Z",
+  "updated_at": "2026-12-27T04:22:26Z",
   "generator": "apks-downloader/server",
   "size_unit": "byte",
   "categories": [
@@ -148,7 +148,7 @@
       "sha256": "cec64669a0e8daa2b39491d5d75b069955706a7c8a998fd5d9a3ae995a88de24",
       "source": "server",
       "status": "ok",
-      "recommended": false,
+      "recommended": true,
       "note": "",
       "urls": [
         "https://panelapk.tukangservis.my.id/apk/faae-tv/1.26.25.apk",
@@ -423,7 +423,7 @@
       "sha256": "72a3527f520db3a1b414916ad96481244e451c41e272ae33344ae5e79abb37dd",
       "source": "server",
       "status": "ok",
-      "recommended": false,
+      "recommended": true,
       "note": "",
       "urls": [
         "https://panelapk.tukangservis.my.id/apk/youtube-no-iklan/2.0.3.apk",
@@ -467,7 +467,7 @@
       "sha256": "9bab07446eb272bf59e57679a09dad884d08a99406a8f31b7752993f29dacca7",
       "source": "server",
       "status": "ok",
-      "recommended": false,
+      "recommended": true,
       "note": "",
       "urls": [
         "https://panelapk.tukangservis.my.id/apk/origin/3.3.8-c30308.apk",
