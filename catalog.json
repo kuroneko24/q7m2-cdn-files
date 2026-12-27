@@ -1,6 +1,6 @@
 {
   "schema": 3,
-  "updated_at": "2026-12-27T04:22:26Z",
+  "updated_at": "2026-12-27T08:47:38Z",
   "generator": "apks-downloader/server",
   "size_unit": "byte",
   "categories": [
@@ -118,19 +118,19 @@
         "DopamineTV",
         "Dopamine TV"
       ],
-      "package": "com.dopaminetv",
+      "package": "com.dopaminetv.mod",
       "category": "TV Online",
       "version_name": "1.0.9",
       "version_code": 13,
-      "size": 17920502,
-      "sha256": "e1ebf35a3c5d244612eec3dcd517be321c58189b785670aa2697626f38d5c5a6",
+      "size": 23090312,
+      "sha256": "b62647ae1620256f03b699f4eee6f7414476ecd2cae3593f593fa14571842888",
       "source": "server",
       "status": "ok",
       "recommended": false,
       "note": "",
       "urls": [
-        "https://panelapk.tukangservis.my.id/apk/dopaminetv/1.0.9.apk",
-        "https://raw.githubusercontent.com/kuroneko24/q7m2-cdn-files/main/apk/dopaminetv/1.0.9.apk"
+        "https://panelapk.tukangservis.my.id/apk/dopaminetv/1.0.9-c13.apk",
+        "https://raw.githubusercontent.com/kuroneko24/q7m2-cdn-files/main/apk/dopaminetv/1.0.9-c13.apk"
       ]
     },
     {
