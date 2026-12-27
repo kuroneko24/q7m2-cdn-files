@@ -1,15 +1,15 @@
 {
   "schema": 1,
   "package": "com.appsdownloader.tv",
-  "version_name": "2.0.38",
-  "version_code": 102,
-  "size": 418944,
-  "sha256": "2e5998194c39d978db1f06a7305302dfbc3d4d25f1a45d180ffdd05d68b234e5",
-  "notes": "badge Rekomendasi di bawah ukuran APK (toggle jempol di panel), badge terpasang pakai v",
-  "pub_date": "2026-12-27T04:13:55Z",
+  "version_name": "2.0.39",
+  "version_code": 103,
+  "size": 423040,
+  "sha256": "cdbcffdb881930e842d73bdb0d7d1e733200f9eca3daed7247aa08700f0c320b",
+  "notes": "auto-restore lisensi setelah install ulang/reset via ID perangkat keras",
+  "pub_date": "2026-12-27T06:21:19Z",
   "mandatory": false,
   "min_version_code": 0,
   "urls": [
-    "https://panelapk.tukangservis.my.id/apk/apps-downloader/2.0.38-c102.apk"
+    "https://panelapk.tukangservis.my.id/apk/apps-downloader/2.0.39-c103.apk"
   ]
 }
