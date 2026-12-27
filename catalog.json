@@ -1,13 +1,13 @@
 {
   "schema": 3,
-  "updated_at": "2026-12-27T08:47:38Z",
+  "updated_at": "2026-12-27T09:13:44Z",
   "generator": "apks-downloader/server",
   "size_unit": "byte",
   "categories": [
     {
       "id": "tv-online",
       "name": "TV Online",
-      "count": 11
+      "count": 10
     },
     {
       "id": "film-series",
@@ -109,28 +109,6 @@
       "urls": [
         "https://panelapk.tukangservis.my.id/apk/cloudstream/4.8.0.apk",
         "https://raw.githubusercontent.com/kuroneko24/q7m2-cdn-files/main/apk/cloudstream/4.8.0.apk"
-      ]
-    },
-    {
-      "id": "dopaminetv",
-      "name": "DopamineTV",
-      "aliases": [
-        "DopamineTV",
-        "Dopamine TV"
-      ],
-      "package": "com.dopaminetv.mod",
-      "category": "TV Online",
-      "version_name": "1.0.9",
-      "version_code": 13,
-      "size": 23090312,
-      "sha256": "b62647ae1620256f03b699f4eee6f7414476ecd2cae3593f593fa14571842888",
-      "source": "server",
-      "status": "ok",
-      "recommended": false,
-      "note": "",
-      "urls": [
-        "https://panelapk.tukangservis.my.id/apk/dopaminetv/1.0.9-c13.apk",
-        "https://raw.githubusercontent.com/kuroneko24/q7m2-cdn-files/main/apk/dopaminetv/1.0.9-c13.apk"
       ]
     },
     {
