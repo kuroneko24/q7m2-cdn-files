@@ -1,6 +1,6 @@
 {
   "schema": 3,
-  "updated_at": "2026-12-27T12:36:10Z",
+  "updated_at": "2026-12-29T22:06:41Z",
   "generator": "apks-downloader/server",
   "size_unit": "byte",
   "categories": [
@@ -346,17 +346,17 @@
       ],
       "package": "org.smarttube.stable",
       "category": "YouTube",
-      "version_name": "32.99",
-      "version_code": 2489,
-      "size": 35557414,
-      "sha256": "d488c752e1b44b04dcc0e557603ffbd45515840709aff853786da20e3b0342ff",
+      "version_name": "33.07",
+      "version_code": 2497,
+      "size": 35602168,
+      "sha256": "ad42ef56e71aa1615e2403b0cf64b047b8ceda391d6615f459bae8d997525beb",
       "source": "server",
       "status": "ok",
       "recommended": false,
       "note": "",
       "urls": [
-        "https://panelapk.tukangservis.my.id/apk/smarttube/32.99.apk",
-        "https://raw.githubusercontent.com/kuroneko24/q7m2-cdn-files/main/apk/smarttube/32.99.apk"
+        "https://panelapk.tukangservis.my.id/apk/smarttube/33.07-c2497-ad42ef56.apk",
+        "https://raw.githubusercontent.com/kuroneko24/q7m2-cdn-files/main/apk/smarttube/33.07-c2497-ad42ef56.apk"
       ]
     },
     {

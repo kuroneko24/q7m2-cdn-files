@@ -1,15 +1,15 @@
 {
   "schema": 1,
   "package": "com.appsdownloader.tv",
-  "version_name": "2.0.40",
-  "version_code": 104,
+  "version_name": "2.0.41",
+  "version_code": 105,
   "size": 423040,
-  "sha256": "f1cc4b358c930d4cbb8efeb188e9b5bf194ff777ecc13e8ed0f958350ae72f48",
-  "notes": "style halaman Memeriksa lisensi disamakan dengan layar kode",
-  "pub_date": "2026-12-27T06:34:50Z",
+  "sha256": "82d7be4a03365004bdfc69fa52e3d1531e8a5a2904677012f3c88ed3e261191f",
+  "notes": "",
+  "pub_date": "2026-12-28T14:39:57Z",
   "mandatory": false,
   "min_version_code": 0,
   "urls": [
-    "https://panelapk.tukangservis.my.id/apk/apps-downloader/2.0.40-c104.apk"
+    "https://panelapk.tukangservis.my.id/apk/apps-downloader/2.0.41-c105-82d7be4a.apk"
   ]
 }
